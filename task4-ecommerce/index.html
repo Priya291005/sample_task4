@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy | Task 4 E-Commerce Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🛍️ ShopEasy</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Shop</a></li>
+      <li><a href="cart.html" class="cart-link">Cart <span id="cartCount" class="cart-count">0</span></a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Welcome to ShopEasy</h1>
+    <p>A full e-commerce demo built for ApexPlanet Internship Task 4 — browse, filter, sort, and add products to your cart.</p>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="card">
+        <h2>Shop Products</h2>
+
+        <div class="filters-bar">
+          <div class="filter-group">
+            <label for="searchInput">Search</label>
+            <input type="text" id="searchInput" placeholder="Search products...">
+          </div>
+
+          <div class="filter-group">
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+              <option value="all">All</option>
+              <option value="electronics">Electronics</option>
+              <option value="fashion">Fashion</option>
+              <option value="home">Home</option>
+              <option value="books">Books</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="priceFilter">Max Price ($)</label>
+            <select id="priceFilter">
+              <option value="all">Any</option>
+              <option value="50">Under $50</option>
+              <option value="100">Under $100</option>
+              <option value="200">Under $200</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sortBy">Sort By</label>
+            <select id="sortBy">
+              <option value="default">Default</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Rating: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="productsGrid" class="products-grid"></div>
+        <p class="empty-msg" id="noProductsMsg" style="display:none;">No products match your filters.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ShopEasy — Built for ApexPlanet Internship Task 4</p>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>

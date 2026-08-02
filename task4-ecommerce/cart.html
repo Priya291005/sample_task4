@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | ShopEasy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🛍️ ShopEasy</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Shop</a></li>
+      <li><a href="cart.html" class="cart-link active">Cart <span id="cartCount" class="cart-count">0</span></a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Your Shopping Cart</h1>
+    <p>Review your items, adjust quantities, and proceed to checkout.</p>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="card">
+        <h2>Cart Items</h2>
+        <div id="cartItemsContainer"></div>
+        <p class="empty-msg" id="emptyCartMsg" style="display:none;">Your cart is empty. <a href="index.html">Continue shopping</a>.</p>
+      </section>
+
+      <section class="card" id="summaryCard" style="display:none;">
+        <h2>Order Summary</h2>
+        <div class="cart-summary">
+          <span>Subtotal</span>
+          <span id="subtotalValue">$0.00</span>
+        </div>
+        <div class="cart-summary">
+          <span>Shipping</span>
+          <span id="shippingValue">$0.00</span>
+        </div>
+        <div class="cart-summary total">
+          <span>Total</span>
+          <span id="totalValue">$0.00</span>
+        </div>
+        <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="checkout.html" class="btn">Proceed to Checkout</a>
+          <button id="clearCartBtn" class="btn btn-secondary">Clear Cart</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ShopEasy — Built for ApexPlanet Internship Task 4</p>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
